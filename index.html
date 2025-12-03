@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee CRUD</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 class="title">Employee Details</h2>
+ <button onclick="addEmployee()" class="add-btn">Add</button>
+
+<input type="text" id="searchBox" placeholder="Search employee..." onkeyup="searchEmployee()">
+
+<div class="employee-container" id="employeeList"></div>
+
+<!-- EMPLOYEE DETAILS MODAL -->
+<div id="employeeModal" class="modal">
+  <div class="modal-content">
+
+    <span class="close" onclick="closeModal()">&times;</span>
+
+    <img id="mImage" class="modal-img">
+    <h2 id="mName"></h2>
+
+    <p><b>Designation:</b> <span id="mDesignation"></span></p>
+    <p><b>Code:</b> <span id="mCode"></span></p>
+    <p><b>Join Date:</b> <span id="mDate"></span></p>
+
+    <button onclick="openEditForm()" class="edit-btn">Edit</button>
+    <button onclick="deleteEmployee()" class="delete-btn">Delete</button>
+   
+
+  </div>
+</div>
+
+<!-- ADD / EDIT FORM MODAL -->
+<div id="formModal" class="modal">
+  <div class="modal-content">
+
+    <span class="close" onclick="closeForm()">&times;</span>
+    <h2 id="formTitle">Edit Employee</h2>
+
+    <input id="fName" type="text" placeholder="Employee Name">
+    <input id="fDesig" type="text" placeholder="Designation">
+    <input id="fCode" type="text" placeholder="Emp Code">
+    <input id="fDate" type="date">
+    <input id="fImg" type="text" placeholder="Image URL">
+
+    <button onclick="saveEmployee()" class="save-btn">Save</button>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
